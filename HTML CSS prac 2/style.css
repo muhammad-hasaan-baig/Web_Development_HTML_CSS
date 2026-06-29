@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url(assets/img/bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat ;
+    background-size: max(1200px,100vw);
+    height: 70vh;
+    position: relative ;
+}
+
+.main .box{
+    height: 70vh;
+    width: 100%;
+    opacity: 0.44;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+nav{
+    max-width: 60vw;
+    margin: auto;
+    justify-content: space-between;
+    display: flex;    
+    align-items: center;
+    height: 62px;
+}
+nav img{
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+     position: relative;
+    z-index: 10;
+}
+.hero{
+    font-family: cursive;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 30px;
+}
+.hero>:first-child{
+    font-weight: bolder;
+    font-size:48px;
+    text-align: center;
+
+}
+.hero>:nth-child(2){
+    font-weight: 400px;
+    font-size: 24px;
+    text-align: center;
+}
+.hero>:nth-child(3){
+    font-weight: 400px;
+    font-size: 20px;
+    text-align: center;
+}

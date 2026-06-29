@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h2>This is HTML forms tutorial. </h2>
+    <form action="backend.php">
+        <div><label for="name">Name : </label><input type="text" name="myName" id="name"></div><br>
+        <div>Role : <input type="text" name="myRole"></div><br>
+        <div>Email : <input type="email" name="myEmail"></div><br>
+        <div> Date : <input type="date" name="myDate" ></div><br>
+        <div> Number :  <input type="number" name="myDate" ></div><br>
+        Are you Eligible? <input type="checkbox" name="myBox"><br>
+        <div> Gender : Male <input type="radio" name="myGender"> Female :  <input type="radio" name="myGender"> Other  <input type="radio" name="myGender"></div><br>
+        <label for="car">Car</label>
+        <select name="car" id="car">
+        <option value="Corolla">Corolla</option>
+        <option value="Lamborghini" selected>Lamborghini</option>
+    <option value="Tesla">Tesla</option></select>
+        <div><input type="submit" value="Submit Now"></div><br>
+        
+        <div><input type="reset" value="reset"><br></div>
+        Tell about yourself :<div> <textarea name="mytext"  cols="30" rows="10"></textarea></div>
+    </form>
+</body>
+</html>
